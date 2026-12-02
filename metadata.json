@@ -1,0 +1,6 @@
+{
+  "name": "CareerOS",
+  "description": "AI-powered career development platform guiding students from exploring career paths to getting hired.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
